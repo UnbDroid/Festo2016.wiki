@@ -19,3 +19,38 @@ Serão ensinadas 2 maneiras de instalar a API, uma simplesmente usando uma maqui
 Pronto, agora é só importar ela para o Oracle Virtual Box (ou outra de sua preferência). Ela já está toda pronta e configurada para uso.
 
 *A senha da máquina é 123456*
+
+##Maneira 2
+1. Baixar o [OpenRobotinoAPI](http://doc.openrobotino.org/download/packages/OpenRobotino1-1.8.32-Linux.deb), ou versão mais atual [aqui](http://wiki.openrobotino.org/index.php?title=Downloads#openrobotino_api). *Lembre-se que o seu sistema operacional deve ser 32 bits, e que a API2 não funciona nem no simulador e nem no robô do laboratório.*
+2. Ir até o arquivo .deb que foi baixado e clicar duas vezes nele
+3. Seguir os passos para instalação. Algumas observações:
+
+* 3.1. Ele deve avisar que o pacote é inseguro. Escolha ignorar e instalar.
+
+* 3.2. Em versões posteriores ao 12.04, é possível que após a instalação, pareça que nada aconteceu, portanto, continue tentando instalar até a pasta /usr/local/OpenRobotinoAPI exista. Para verificar isso digite:
+`cd /usr/local/OpenRobotinoAPI`
+
+Pronto, agora a API está instalada no seu computador.
+
+#Compilando
+Para compilar, basta utilizar o comando make e o compilador g++. Se eles não tiverem instalados no computador digite:
+
+`sudo apt-get install g++ make`
+
+Como exemplo, será utilizado os exemplos que vem com a API. Copie os exemplos para uma pasta que você possa editar.
+
+`cp /usr/local/OpenRobotinoAPI/1/examples/ /seu/novo/destino/examples/`
+
+Dentro da pasta examples, vá para o exemplo c++ circle
+
+`cd c++/circle/`
+
+O Makefile presente no exemplo necessita de uma variável do sistema chamada OPENROBOTINOAPI_DIR, ela provavelmente não existe no seu sistema, portanto, é necessário criá-la. Isso se faz da seguinte maneira:
+
+`export OPENROBOTINOAPI_DIR=/usr/local/OpenRobotinoAPI`
+
+Para não ter que digitar isso toda vez que abrir o terminal, va para `cd ~`(Não esteja logado como su), e adicione no final do arquivo .bashrc `gedit .bashrc`(Ou editor da sua escolhe) o comando acima.
+
+Pronto, agora é só voltar para a pasta do exemplo do círculo e digitar `make`.
+
+# Rodando os programas no simulador ou robô

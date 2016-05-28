@@ -1,0 +1,7 @@
+#Começando
+
+O Robotino é um robô criado pela [Festo](http://www.festo-didactic.com/int-en/services/robotino/?fbid=aW50LmVuLjU1Ny4xNy4zNC4xMTY4) para ajudar no ensino da robótica. O Robotino do laboratório é a 1 versão e foi produzido em 2007. O [manual](https://github.com/UnbDroid/Festo2016/blob/master/CD/544305_Robotino_DEEN.pdf) se encontra na pasta CD no github. 
+
+Ele pode ser programado através de um software próprio, o [Robotino View](http://www.festo-didactic.com/int-en/services/robotino/programming/robotino-view/?fbid=aW50LmVuLjU1Ny4xNy4zNC4xNDI2), ou então através de uma gama de [outras linguagens](http://www.festo-didactic.com/int-en/services/robotino/programming/?fbid=aW50LmVuLjU1Ny4xNy4zNC4xNDI1). 
+
+A linguagem escolhida para programação foi [c++](http://wiki.openrobotino.org/index.php?title=Cpp). Para poder usá-la existe uma API. Versões mais novas utilizam a [RobotinoAPI2](http://wiki.openrobotino.org/index.php?title=API2), porém o Robotino versão antiga e é compatível apenas com a [OpenRobotinoAPI](http://wiki.openrobotino.org/index.php?title=OpenRobotinoAPI). A documentação dessa API pode ser encontrada [aqui](http://doc.openrobotino.org/documentation/OpenRobotinoAPI/1/doc/).

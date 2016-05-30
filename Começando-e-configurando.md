@@ -13,14 +13,14 @@ Serão ensinadas 2 maneiras de instalar a API, uma simplesmente usando uma maqui
 
 *A API também pode ser instalada no Windows, mas esse tipo de instalação não será abordada aqui (talvez algo para se fazer no futuro)*
 
-##Maneira 1
+##Método 1
 1. Primeiramente deve-se instalar uma máquina virtual de sua preferência. Recomenda-se utilizar a da [Oracle Virtual Box](https://www.virtualbox.org/). 
 2. Depois basta importar a máquina virtual [aqui](https://drive.google.com/open?id=0B-miZmAunwnvT2hhcGZPSzVyNUk) presente.
 Pronto, agora é só importar ela para o Oracle Virtual Box (ou outra de sua preferência). Ela já está toda pronta e configurada para uso.
 
 *A senha da máquina é 123456*
 
-##Maneira 2
+##Método 2
 1. Baixar o [OpenRobotinoAPI](http://doc.openrobotino.org/download/packages/OpenRobotino1-1.8.32-Linux.deb), ou versão mais atual [aqui](http://wiki.openrobotino.org/index.php?title=Downloads#openrobotino_api). *Lembre-se que o seu sistema operacional deve ser 32 bits, e que a API2 não funciona nem no simulador e nem no robô do laboratório.*
 2. Ir até o arquivo .deb que foi baixado e clicar duas vezes nele
 3. Seguir os passos para instalação. Algumas observações:
@@ -33,6 +33,8 @@ Pronto, agora é só importar ela para o Oracle Virtual Box (ou outra de sua pre
 Pronto, agora a API está instalada no seu computador.
 
 #Compilando
+Se estiver usando a máquina virtual fornecida, basta rodas make nos exemplos na pasta ~/Documentos/examples/c++.
+
 Para compilar, basta utilizar o comando make e o compilador g++. Se eles não tiverem instalados no computador digite:
 
 `sudo apt-get install g++ make`
@@ -41,7 +43,7 @@ Como exemplo, será utilizado os exemplos que vem com a API. Copie os exemplos p
 
 `cp /usr/local/OpenRobotinoAPI/1/examples/ /seu/novo/destino/examples/`
 
-Dentro da pasta examples, vá para o exemplo c++ circle
+Dentro da pasta examples, que você criou, vá para o exemplo c++ circle
 
 `cd c++/circle/`
 
@@ -54,3 +56,22 @@ Para não ter que digitar isso toda vez que abrir o terminal, va para `cd ~`(Nã
 Pronto, agora é só voltar para a pasta do exemplo do círculo e digitar `make`.
 
 # Rodando os programas no simulador ou robô
+##Programas no Robotino
+Todos os programas exemplos compilados seguem o mesmo padrão. Ao executar, eles procuram se conectar com o IP padrão 127.26.1.1. Esse é o IP padrão do Robotino quando se conecta a ele.
+
+A maneira mais fácil de se conectar é acessando a própria rede Wifi que o robô gera enquanto está ligado.
+
+Assim que estiver conectado na rede do robô, basta executar qualquer um dos programas exemplos, por exemplo:
+
+`./circle`
+
+Se o robô possuir algum outro endereço de IP, por exemplo 192.68.1.10, basta digitá-lo após a execução de qualquer um dos exemplos
+
+`./circle 192.68.1.10`
+##Programas na simulação
+Primeiro instale o simulador na sua máquina Windows.
+O simulador funciona como se fosse um Robotino, então se acessa ele da mesma maneira, basta chamar o programa com o endereço de IP do seu computador seguido da porta que o simulador estiver rodando, (normalmente é a 8080). Por exemplo 127.0.0.0:8080.
+
+Se estiver usando a máquina virtual fornecida, o endereço de IP do seu Windows para ela é 10.0.2.2, então para rodar o código no simulador digite:
+
+`./circle 10.0.2.2:8080`

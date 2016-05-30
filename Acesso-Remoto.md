@@ -1,7 +1,7 @@
 # Métodos básicos
-* Robotino Users
+* Usuários Robotino
  * robotino (password: robotino)
-   * root (password: dorp6)
+ * root (password: dorp6)
 * Wifi: Lembrar de pegar no Lab qual é o nome da rede
 * Web-Interface: 172.26.1.1
 

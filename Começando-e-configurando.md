@@ -57,7 +57,7 @@ Pronto, agora é só voltar para a pasta do exemplo do círculo e digitar `make`
 
 # Rodando os programas no simulador ou robô
 ##Programas no Robotino
-Todos os programas exemplos compilados seguem o mesmo padrão. Ao executar, eles procuram se conectar com o IP padrão 127.26.1.1. Esse é o IP padrão do Robotino quando se conecta a ele.
+Todos os programas exemplos compilados seguem o mesmo padrão. Ao executar, eles procuram se conectar com o IP padrão 172.26.1.1. Esse é o IP padrão do Robotino quando se conecta a ele.
 
 A maneira mais fácil de se conectar é acessando a própria rede Wifi que o robô gera enquanto está ligado.
 

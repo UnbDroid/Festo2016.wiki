@@ -75,3 +75,8 @@ O simulador funciona como se fosse um Robotino, então se acessa ele da mesma ma
 Se estiver usando a máquina virtual fornecida, o endereço de IP do seu Windows para ela é 10.0.2.2, então para rodar o código no simulador digite:
 
 `./circle 10.0.2.2:8080`
+
+
+# Código para examinar
+
+Nesse [link](http://svn.openrobotino.org/trunk/openrobotino1/lib/rec/robotino/) tem os código da API

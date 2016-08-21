@@ -55,28 +55,6 @@ Para não ter que digitar isso toda vez que abrir o terminal, va para `cd ~`(Nã
 
 Pronto, agora é só voltar para a pasta do exemplo do círculo e digitar `make`.
 
-# Rodando os programas no simulador ou robô
-##Programas no Robotino
-Todos os programas exemplos compilados seguem o mesmo padrão. Ao executar, eles procuram se conectar com o IP padrão 172.26.1.1. Esse é o IP padrão do Robotino quando se conecta a ele.
-
-A maneira mais fácil de se conectar é acessando a própria rede Wifi que o robô gera enquanto está ligado.
-
-Assim que estiver conectado na rede do robô, basta executar qualquer um dos programas exemplos, por exemplo:
-
-`./circle`
-
-Se o robô possuir algum outro endereço de IP, por exemplo 192.68.1.10, basta digitá-lo após a execução de qualquer um dos exemplos
-
-`./circle 192.68.1.10`
-##Programas na simulação
-Primeiro instale o simulador na sua máquina Windows.
-O simulador funciona como se fosse um Robotino, então se acessa ele da mesma maneira, basta chamar o programa com o endereço de IP do seu computador seguido da porta que o simulador estiver rodando, (normalmente é a 8080). Por exemplo 127.0.0.0:8080.
-
-Se estiver usando a máquina virtual fornecida, o endereço de IP do seu Windows para ela é 10.0.2.2, então para rodar o código no simulador digite:
-
-`./circle 10.0.2.2:8080`
-
-
 # Código para examinar
 
 Nesse [link](http://svn.openrobotino.org/trunk/openrobotino1/lib/rec/robotino/) tem os código da API
